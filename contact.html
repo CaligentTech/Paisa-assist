@@ -12,6 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet" />
+    <link rel="icon" type="image/webp" href="images/PAISA Assist Logo on Transparent Background.webp" />
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -21,14 +22,67 @@
     <header class="site-header">
         <nav class="site-nav" aria-label="Main navigation">
             <a href="index.html" class="site-nav__logo" aria-label="PAISA assist home">
-                <img src="images/logo-white.png" alt="PAISA assist" />
+                <img src="images/logo.webp" alt="PAISA assist" />
             </a>
             <ul class="site-nav__list">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
-                <li><a href="services.html">Services</a></li>
+                <li class="has-dropdown">
+                    <a href="services.html" class="site-nav__dropbtn">
+                        Services
+                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </a>
+                    <ul class="dropdown" role="menu">
+                        <li role="none">
+                            <a href="services.html#loans" role="menuitem" class="dropdown__item">
+                                <span class="dropdown__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18" />
+                                        <path d="M3 10h18" />
+                                        <path d="M5 6l7-3 7 3" />
+                                        <path d="M4 10v11" />
+                                        <path d="M20 10v11" />
+                                        <path d="M8 14v3" />
+                                        <path d="M12 14v3" />
+                                        <path d="M16 14v3" />
+                                    </svg>
+                                </span>
+                                Loan Services
+                            </a>
+                        </li>
+                        <li role="none">
+                            <a href="services.html#insurance" role="menuitem" class="dropdown__item">
+                                <span class="dropdown__icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" />
+                                    </svg>
+                                </span>
+                                Insurance Services
+                            </a>
+                        </li>
+                        <li role="none">
+                            <a href="services.html#investments" role="menuitem" class="dropdown__item">
+                                <span class="dropdown__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                                        <polyline points="16 7 22 7 22 13" />
+                                    </svg>
+                                </span>
+                                Investment Services
+                            </a>
+                        </li>
+                    </ul>
+                </li>
                 <li><a href="contact.html" aria-current="page">Contact</a></li>
             </ul>
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </nav>
     </header>
 
@@ -45,7 +99,8 @@
                     To receive submissions, replace the action URL with your own endpoint,
                     e.g. a Formspree form (https://formspree.io) or Web3Forms.
                 -->
-                <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="form">
+                <form action="https://formspree.io/f/xppdedyw" method="POST" class="form" id="contact-form">
+                    <input type="hidden" name="_subject" value="New Enquiry from PAISA assist Website" />
 
                     <div class="field">
                         <label for="name">Your name <span class="req" aria-hidden="true">*</span></label>
@@ -53,9 +108,9 @@
                     </div>
 
                     <div class="field">
-                        <label for="phone">Your mobile number</label>
+                        <label for="phone">Your mobile number <span class="req" aria-hidden="true">*</span></label>
                         <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+91"
-                            inputmode="tel" />
+                            inputmode="tel" required />
                     </div>
 
                     <div class="field">
@@ -71,7 +126,13 @@
                     <div class="form__actions">
                         <button type="submit" class="form__submit">Submit</button>
                     </div>
+                    <p class="form__error" id="form-error" hidden></p>
                 </form>
+
+                <div class="form__thankyou" id="form-thankyou" hidden>
+                    <h3>Thank You!</h3>
+                    <p>We have received your message and will get back to you shortly.</p>
+                </div>
             </section>
 
             <!-- RIGHT: office card -->
@@ -107,6 +168,96 @@
         </div>
     </main>
 
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container site-footer__grid">
+            <div class="site-footer__brand">
+                <img src="images/logo-white.webp" alt="PAISA assist" class="site-footer__logo" />
+                <p class="site-footer__tagline">One Trusted Partner. Complete Financial Solutions.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="site-footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul class="site-footer__links">
+                    <li><a href="services.html#loans">Loan Services</a></li>
+                    <li><a href="services.html#insurance">Insurance Services</a></li>
+                    <li><a href="services.html#investments">Investment Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Office</h4>
+                <address class="site-footer__address">
+                    Level 4, Santhi Emerald Building, Cheruparambath Road, Kadavanthra, Opp Samsung Service Center,
+                    Ernakulam 682020
+                </address>
+                <a href="tel:+919090990939" class="site-footer__phone">90909 90939</a>
+            </div>
+        </div>
+        <div class="site-footer__bottom">
+            <p>© 2026 PAISA assist. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const navList = document.querySelector('.site-nav__list');
+        hamburger?.addEventListener('click', () => {
+            const open = navList.classList.toggle('mobile-open');
+            hamburger.setAttribute('aria-expanded', open);
+        });
+        document.querySelector('.site-nav__dropbtn .chevron')?.addEventListener('click', e => {
+            e.preventDefault();
+            e.stopPropagation();
+            e.currentTarget.closest('.has-dropdown')?.classList.toggle('open');
+        });
+
+        /* ---- Formspree AJAX submission (no redirect) ---- */
+        const contactForm = document.getElementById('contact-form');
+        const formThankyou = document.getElementById('form-thankyou');
+        const formError = document.getElementById('form-error');
+
+        contactForm?.addEventListener('submit', async e => {
+            e.preventDefault();
+            const submitBtn = contactForm.querySelector('.form__submit');
+            const origText = submitBtn.textContent;
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Sending...';
+            formError.hidden = true;
+
+            try {
+                const res = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: new FormData(contactForm),
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (res.ok) {
+                    contactForm.reset();
+                    contactForm.hidden = true;
+                    formThankyou.hidden = false;
+                } else {
+                    const data = await res.json().catch(() => ({}));
+                    formError.textContent = data.errors
+                        ? data.errors.map(err => err.message).join(', ')
+                        : 'Something went wrong. Please try again.';
+                    formError.hidden = false;
+                }
+            } catch {
+                formError.textContent = 'Network error. Please check your connection and try again.';
+                formError.hidden = false;
+            } finally {
+                submitBtn.disabled = false;
+                submitBtn.textContent = origText;
+            }
+        });
+    </script>
 </body>
 
 </html>

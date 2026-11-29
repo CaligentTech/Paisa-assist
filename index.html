@@ -12,10 +12,79 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet" />
+    <link rel="icon" type="image/webp" href="images/PAISA Assist Logo on Transparent Background.webp" />
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
+
+    <!-- MOBILE HEADER (homepage only, shown <= 900px) -->
+    <header class="site-header home-mobile-header">
+        <nav class="site-nav" aria-label="Mobile navigation">
+            <a href="index.html" class="site-nav__logo" aria-label="PAISA assist home">
+                <img src="images/logo.webp" alt="PAISA assist" />
+            </a>
+            <ul class="site-nav__list">
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="has-dropdown">
+                    <a href="services.html" class="site-nav__dropbtn">
+                        Services
+                        <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 9l6 6 6-6" />
+                        </svg>
+                    </a>
+                    <ul class="dropdown" role="menu">
+                        <li role="none">
+                            <a href="services.html#loans" role="menuitem" class="dropdown__item">
+                                <span class="dropdown__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18" />
+                                        <path d="M3 10h18" />
+                                        <path d="M5 6l7-3 7 3" />
+                                        <path d="M4 10v11" />
+                                        <path d="M20 10v11" />
+                                        <path d="M8 14v3" />
+                                        <path d="M12 14v3" />
+                                        <path d="M16 14v3" />
+                                    </svg>
+                                </span>
+                                Loan Services
+                            </a>
+                        </li>
+                        <li role="none">
+                            <a href="services.html#insurance" role="menuitem" class="dropdown__item">
+                                <span class="dropdown__icon">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" />
+                                    </svg>
+                                </span>
+                                Insurance Services
+                            </a>
+                        </li>
+                        <li role="none">
+                            <a href="services.html#investments" role="menuitem" class="dropdown__item">
+                                <span class="dropdown__icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                                        <polyline points="16 7 22 7 22 13" />
+                                    </svg>
+                                </span>
+                                Investment Services
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
 
     <!-- HERO -->
     <header class="hero" id="home">
@@ -24,22 +93,72 @@
         <div class="hero-left">
             <picture>
                 <!-- Mobile view (900px and below) -->
-                <source media="(max-width: 900px)" srcset="images/hero-bg-mobile.jpeg" />
+                <source media="(max-width: 900px)" srcset="images/hero-bg-mobile.webp" />
                 <!-- Desktop view (default) -->
-                <img class="hero-bg" src="images/hero-bg-desktop.jpeg" alt="" />
+                <img class="hero-bg" src="images/hero-bg-desktop.webp" alt="" />
             </picture>
 
             <nav class="nav" aria-label="Main navigation">
                 <ul>
                     <li><a href="index.html" aria-current="page">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Services</a></li>
+                    <li class="has-dropdown">
+                        <a href="services.html" class="site-nav__dropbtn">
+                            Services
+                            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M6 9l6 6 6-6" />
+                            </svg>
+                        </a>
+                        <ul class="dropdown" role="menu">
+                            <li role="none">
+                                <a href="services.html#loans" role="menuitem" class="dropdown__item">
+                                    <span class="dropdown__icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18" />
+                                        <path d="M3 10h18" />
+                                        <path d="M5 6l7-3 7 3" />
+                                        <path d="M4 10v11" />
+                                        <path d="M20 10v11" />
+                                        <path d="M8 14v3" />
+                                        <path d="M12 14v3" />
+                                        <path d="M16 14v3" />
+                                    </svg>
+                                    </span>
+                                    Loan Services
+                                </a>
+                            </li>
+                            <li role="none">
+                                <a href="services.html#insurance" role="menuitem" class="dropdown__item">
+                                    <span class="dropdown__icon">
+                                        <svg viewBox="0 0 24 24" fill="currentColor">
+                                            <path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z" />
+                                        </svg>
+                                    </span>
+                                    Insurance Services
+                                </a>
+                            </li>
+                            <li role="none">
+                                <a href="services.html#investments" role="menuitem" class="dropdown__item">
+                                    <span class="dropdown__icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                                        <polyline points="16 7 22 7 22 13" />
+                                    </svg>
+                                    </span>
+                                    Investment Services
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </nav>
 
             <div class="hero-brand">
-                <img class="hero-brand__logo" src="images/logo-white.png" alt="PAISA assist" />
+                <img class="hero-brand__logo" src="images/logo-white.webp" alt="PAISA assist" />
                 <p class="tagline"><span>Disbursing Happiness</span></p>
             </div>
 
@@ -49,34 +168,34 @@
         <!-- RIGHT: white panel -->
         <div class="hero-right">
             <a href="index.html" class="hero-right__logo" aria-label="PAISA assist home">
-                <img src="images/logo.png" alt="PAISA assist" />
+                <img src="images/logo.webp" alt="PAISA assist" />
             </a>
 
             <div class="cards">
                 <a href="services.html#loans" class="card card--loans">
                     <span class="card__icon" aria-hidden="true">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M12 3 3 8l9 5 9-5-9-5Z" />
-                            <path d="m3 12 9 5 9-5" />
-                            <path d="m3 16 9 5 9-5" />
-                        </svg>
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M3 21h18" />
+                                        <path d="M3 10h18" />
+                                        <path d="M5 6l7-3 7 3" />
+                                        <path d="M4 10v11" />
+                                        <path d="M20 10v11" />
+                                        <path d="M8 14v3" />
+                                        <path d="M12 14v3" />
+                                        <path d="M16 14v3" />
+                                    </svg>
                     </span>
                     <span class="card__text">
                         <strong>Loans</strong>
                         <small>Get instant loans for your needs</small>
                     </span>
-                    <span class="card__arrow" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M7 17 17 7" />
-                            <path d="M8 7h9v9" />
-                        </svg>
-                    </span>
                 </a>
 
-                <!-- Space reserved for the animation your boss will add -->
-                <div class="hero-visual" id="hero-animation"></div>
+                <!-- Glossy Golden Rupee Coin -->
+                <div class="hero-visual" id="hero-animation">
+                    <img src="images/Glossy Golden Rupee Coin.webp" alt="PAISA assist Rupee Coin" class="hero-coin" />
+                </div>
 
                 <a href="services.html#insurance" class="card card--small">
                     <span class="card__icon" aria-hidden="true">
@@ -92,38 +211,16 @@
 
                 <a href="services.html#investments" class="card card--small">
                     <span class="card__icon" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="currentColor">
-                            <rect x="4" y="13" width="4" height="7" rx="1" />
-                            <rect x="10" y="9" width="4" height="11" rx="1" />
-                            <rect x="16" y="4" width="4" height="16" rx="1" />
-                        </svg>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                                        <polyline points="16 7 22 7 22 13" />
+                                    </svg>
                     </span>
                     <span class="card__text">
-                        <strong>SIP</strong>
+                        <strong>Investments</strong>
                         <small>Build long-term wealth, steadily</small>
                     </span>
-                </a>
-            </div>
-
-            <div class="socials">
-                <a href="#" aria-label="X (Twitter)">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                    </svg>
-                </a>
-                <a href="#" aria-label="Instagram">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                        <rect x="3" y="3" width="18" height="18" rx="5" />
-                        <circle cx="12" cy="12" r="4" />
-                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                    </svg>
-                </a>
-                <a href="#" aria-label="Facebook">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                        <path
-                            d="M14 8.5V6.9c0-.7.2-1.1 1.2-1.1H17V2.5h-2.6C11.6 2.5 10.5 4.2 10.5 6.6v1.9H8v3.3h2.5v9.7H14v-9.7h2.6l.4-3.3H14Z" />
-                    </svg>
                 </a>
             </div>
         </div>
@@ -135,7 +232,7 @@
         <div class="container intro__grid">
 
             <div class="intro__content">
-                <span class="eyebrow">Welcome to PAISA assist</span>
+                <span class="eyebrow">About Us</span>
                 <h2 class="section-title">Your Financial Dreams, <span>Our Commitment!</span></h2>
                 <p class="lead">
                     Looking for the right financial solutions to secure your future and achieve your dreams? We're here
@@ -146,28 +243,13 @@
                     offer a comprehensive range of financial solutions tailored to your needs and goals.
                 </p>
                 <p>
-                    Whether you're looking for a Personal Loan, Business Loan, Home Loan, Car Loan or other financing
-                    options, our expert team is here to guide you every step of the way. Beyond loans, we also help you
-                    explore the right Insurance and Investment solutions to protect what matters most and grow your
-                    wealth.
+                    Whether you're looking for a Personal Loan, Business Loan, Home Loan, Car Loan, or other financing
+                    options, our expert team is here to guide you every step of the way.
                 </p>
-
-                <ul class="chips" aria-label="Loan types we help with">
-                    <li>Personal Loan</li>
-                    <li>Business Loan</li>
-                    <li>Home Loan</li>
-                    <li>Car Loan</li>
-                    <li>Loan Against Property</li>
-                </ul>
-
-                <a href="services.html" class="btn">
-                    Explore Our Services
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="m13 6 6 6-6 6" />
-                    </svg>
-                </a>
+                <p>
+                    Beyond loans, we also help you explore the right Insurance and Investment Solutions to protect what
+                    matters most, grow your wealth and build a financially secure future.
+                </p>
             </div>
 
             <div class="intro__panel">
@@ -187,6 +269,23 @@
             </div>
 
         </div>
+
+        <div class="container intro__mv">
+            <div class="intro__mv-item">
+                <h3 class="section-title">Our <span>Mission</span></h3>
+                <p>To simplify financial decision-making by providing reliable loan assistance, personalized insurance
+                    solutions and informed investment guidance. We are committed to making financial services more
+                    accessible through professional expertise, transparent practices and dedicated customer support,
+                    helping individuals and businesses achieve their financial goals with confidence.</p>
+            </div>
+            <div class="intro__mv-item">
+                <h3 class="section-title">Our <span>Vision</span></h3>
+                <p>To become a trusted and preferred partner in comprehensive financial services by offering innovative
+                    loan, insurance and investment solutions under one roof. We aspire to build lasting relationships
+                    through trust, transparency and customer satisfaction while empowering individuals and businesses to
+                    secure their financial future, protect what matters most and create long-term wealth.</p>
+            </div>
+        </div>
     </section>
 
     <!-- ===== EXPLORE SERVICES SECTION ===== -->
@@ -205,52 +304,77 @@
                 </h2>
             </div>
 
-            <!-- Emoji carousel (royal blue pill tabs) -->
-            <div class="emo-carousel" role="tablist" aria-label="Service categories">
-                <button class="emo-carousel__prev" aria-label="Scroll left">&#8249;</button>
-                <div class="emo-carousel__track-wrap">
-                    <ul class="emo-carousel__track">
-                        <li><button class="emo-pill emo-pill--active" role="tab">🏠 Home Loan</button></li>
-                        <li><button class="emo-pill" role="tab">👤 Personal Loan</button></li>
-                        <li><button class="emo-pill" role="tab">🚗 Car Loan</button></li>
-                        <li><button class="emo-pill" role="tab">💼 Business Loan</button></li>
-                        <li><button class="emo-pill" role="tab">🏘 Property Loan</button></li>
-                        <li><button class="emo-pill" role="tab">❤️ Life Insurance</button></li>
-                        <li><button class="emo-pill" role="tab">🛡️ Health Insurance</button></li>
-                        <li><button class="emo-pill" role="tab">📈 Mutual Funds</button></li>
-                        <li><button class="emo-pill" role="tab">💰 SIP</button></li>
-                    </ul>
-                </div>
-                <button class="emo-carousel__next" aria-label="Scroll right">&#8250;</button>
+            <!-- Category filter tabs -->
+            <div class="explore-tabs" role="tablist" aria-label="Service categories">
+                <button class="emo-pill emo-pill--active" role="tab" aria-selected="true"
+                    data-filter="loans">Loans</button>
+                <button class="emo-pill" role="tab" aria-selected="false"
+                    data-filter="insurance">Insurance</button>
+                <button class="emo-pill" role="tab" aria-selected="false"
+                    data-filter="investments">Investments</button>
             </div>
 
-            <!-- 6 image cards — 3 per row, 2 rows -->
+            <!-- 12 service cards filtered by category -->
             <div class="xp-cards">
 
-                <!-- ROW 1: 2 Loans + 1 Insurance -->
-                <a href="services.html#loans" class="xp-card">
+                <!-- LOANS (8) -->
+                <a href="services.html#loans" class="xp-card" data-category="loans">
                     <div class="xp-card__img-wrap">
-                        <!-- Replace src with your image -->
-                        <img src="images/homeloan.jpeg" onerror="this.style.display='none'" alt="Home Loan" />
+                        <img src="images/service_images/new car loan.webp" onerror="this.style.display='none'" alt="New Car Loan" />
                         <div class="xp-card__placeholder" aria-hidden="true">
-                            <span>🏠</span>
+                            <span>🚗</span>
                         </div>
                     </div>
                     <div class="xp-card__overlay">
                         <div class="xp-card__info">
                             <span class="xp-card__tag">Loan</span>
-                            <h3 class="xp-card__name">Home Loan</h3>
+                            <h3 class="xp-card__name">New Car Loan</h3>
                         </div>
                         <div class="xp-card__hover">
-                            <p>Finance your dream home — tenures up to 30 years, rates from 8.5% p.a.</p>
                             <span class="xp-card__more">Show More →</span>
                         </div>
                     </div>
                 </a>
 
-                <a href="services.html#loans" class="xp-card">
+                <a href="services.html#loans" class="xp-card" data-category="loans">
                     <div class="xp-card__img-wrap">
-                        <img src="images/personalloan.jpeg" onerror="this.style.display='none'" alt="Personal Loan" />
+                        <img src="images/service_images/used car loan.webp" onerror="this.style.display='none'" alt="Used Car Loan" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>🚙</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Loan</span>
+                            <h3 class="xp-card__name">Used Car Loan</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services.html#loans" class="xp-card" data-category="loans">
+                    <div class="xp-card__img-wrap">
+                        <img src="images/service_images/topup loan.webp" onerror="this.style.display='none'" alt="Car Loan Topup" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>🔑</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Loan</span>
+                            <h3 class="xp-card__name">Car Loan Topup</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services.html#loans" class="xp-card" data-category="loans">
+                    <div class="xp-card__img-wrap">
+                        <img src="images/personalloan.webp" onerror="this.style.display='none'" alt="Personal Loan" />
                         <div class="xp-card__placeholder" aria-hidden="true">
                             <span>👤</span>
                         </div>
@@ -261,15 +385,87 @@
                             <h3 class="xp-card__name">Personal Loan</h3>
                         </div>
                         <div class="xp-card__hover">
-                            <p>Instant funds, no collateral — disbursal within 24 hours.</p>
                             <span class="xp-card__more">Show More →</span>
                         </div>
                     </div>
                 </a>
 
-                <a href="services.html#insurance" class="xp-card">
+                <a href="services.html#loans" class="xp-card" data-category="loans">
                     <div class="xp-card__img-wrap">
-                        <img src="images/LifeInsurance.jpeg" onerror="this.style.display='none'" alt="Life Insurance" />
+                        <img src="images/service_images/business loan.webp" onerror="this.style.display='none'" alt="Business Loan" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>💼</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Loan</span>
+                            <h3 class="xp-card__name">Business Loan</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services.html#loans" class="xp-card" data-category="loans">
+                    <div class="xp-card__img-wrap">
+                        <img src="images/service_images/property loan.webp" onerror="this.style.display='none'" alt="Property Loan" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>🏘️</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Loan</span>
+                            <h3 class="xp-card__name">Property Loan</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services.html#loans" class="xp-card" data-category="loans">
+                    <div class="xp-card__img-wrap">
+                        <img src="images/homeloan.webp" onerror="this.style.display='none'" alt="Home Loan" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>🏠</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Loan</span>
+                            <h3 class="xp-card__name">Home Loan</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="services.html#loans" class="xp-card" data-category="loans">
+                    <div class="xp-card__img-wrap">
+                        <img src="images/service_images/credit card loan.webp" onerror="this.style.display='none'" alt="Credit Card" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>💳</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Loan</span>
+                            <h3 class="xp-card__name">Credit Card</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- INSURANCE (2) -->
+                <a href="services.html#insurance" class="xp-card" data-category="insurance" hidden>
+                    <div class="xp-card__img-wrap">
+                        <img src="images/LifeInsurance.webp" onerror="this.style.display='none'" alt="Life Insurance" />
                         <div class="xp-card__placeholder" aria-hidden="true">
                             <span>❤️</span>
                         </div>
@@ -280,16 +476,14 @@
                             <h3 class="xp-card__name">Life Insurance</h3>
                         </div>
                         <div class="xp-card__hover">
-                            <p>Secure your family's future — term & endowment plans at the best rates.</p>
                             <span class="xp-card__more">Show More →</span>
                         </div>
                     </div>
                 </a>
 
-                <!-- ROW 2: 1 Insurance + 2 Investments -->
-                <a href="services.html#insurance" class="xp-card">
+                <a href="services.html#insurance" class="xp-card" data-category="insurance" hidden>
                     <div class="xp-card__img-wrap">
-                        <img src="images/healthinsurance.jpeg" onerror="this.style.display='none'"
+                        <img src="images/healthinsurance.webp" onerror="this.style.display='none'"
                             alt="Health Insurance" />
                         <div class="xp-card__placeholder" aria-hidden="true">
                             <span>🛡️</span>
@@ -301,15 +495,34 @@
                             <h3 class="xp-card__name">Health Insurance</h3>
                         </div>
                         <div class="xp-card__hover">
-                            <p>Cashless hospitalisation at 7000+ hospitals — for individuals & families.</p>
                             <span class="xp-card__more">Show More →</span>
                         </div>
                     </div>
                 </a>
 
-                <a href="services.html#investments" class="xp-card">
+                <a href="services.html#insurance" class="xp-card" data-category="insurance" hidden>
                     <div class="xp-card__img-wrap">
-                        <img src="images/SIP.jpeg" onerror="this.style.display='none'" alt="SIP" />
+                        <img src="images/service_images/motor insurance.webp" onerror="this.style.display='none'"
+                            alt="Motor Insurance" />
+                        <div class="xp-card__placeholder" aria-hidden="true">
+                            <span>🚘</span>
+                        </div>
+                    </div>
+                    <div class="xp-card__overlay">
+                        <div class="xp-card__info">
+                            <span class="xp-card__tag">Insurance</span>
+                            <h3 class="xp-card__name">Motor Insurance</h3>
+                        </div>
+                        <div class="xp-card__hover">
+                            <span class="xp-card__more">Show More →</span>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- INVESTMENTS (2) -->
+                <a href="services.html#investments" class="xp-card" data-category="investments" hidden>
+                    <div class="xp-card__img-wrap">
+                        <img src="images/SIP.webp" onerror="this.style.display='none'" alt="SIP" />
                         <div class="xp-card__placeholder" aria-hidden="true">
                             <span>💰</span>
                         </div>
@@ -320,15 +533,14 @@
                             <h3 class="xp-card__name">SIP</h3>
                         </div>
                         <div class="xp-card__hover">
-                            <p>Start from ₹500/month — harness compounding for long-term wealth.</p>
                             <span class="xp-card__more">Show More →</span>
                         </div>
                     </div>
                 </a>
 
-                <a href="services.html#investments" class="xp-card">
+                <a href="services.html#investments" class="xp-card" data-category="investments" hidden>
                     <div class="xp-card__img-wrap">
-                        <img src="images/mutualfunds.jpeg" onerror="this.style.display='none'" alt="Mutual Funds" />
+                        <img src="images/mutualfunds.webp" onerror="this.style.display='none'" alt="Mutual Funds" />
                         <div class="xp-card__placeholder" aria-hidden="true">
                             <span>📈</span>
                         </div>
@@ -339,7 +551,6 @@
                             <h3 class="xp-card__name">Mutual Funds</h3>
                         </div>
                         <div class="xp-card__hover">
-                            <p>Equity, debt, hybrid & ELSS — expert-managed, diversified portfolios.</p>
                             <span class="xp-card__more">Show More →</span>
                         </div>
                     </div>
@@ -351,63 +562,6 @@
             <div class="explore__cta">
                 <a href="services.html" class="btn">
                     View Services
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
-                        stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="m13 6 6 6-6 6" />
-                    </svg>
-                </a>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- ===== MISSION & VISION (brief) ===== -->
-    <section class="mvs" id="mission">
-        <div class="container">
-
-            <div class="mvs__header">
-                <span class="eyebrow">Who We Are</span>
-                <h2 class="mvs__title">Building Financial Confidence.<br><span>Securing Your Future.</span></h2>
-            </div>
-
-            <div class="mvs__cards">
-
-                <!-- Mission -->
-                <div class="mvs__card mvs__card--mission">
-                    <div class="mvs__card-icon" aria-hidden="true">🎯</div>
-                    <h3>Our Mission</h3>
-                    <p>To simplify financial decision-making by providing reliable loan assistance, personalised
-                        insurance solutions and informed investment guidance — making financial services accessible
-                        through professional expertise and transparent practices.</p>
-                </div>
-
-                <!-- Vision -->
-                <div class="mvs__card mvs__card--vision">
-                    <div class="mvs__card-icon" aria-hidden="true">🔭</div>
-                    <h3>Our Vision</h3>
-                    <p>To become a trusted partner in comprehensive financial services — offering innovative loan,
-                        insurance and investment solutions under one roof, building lasting relationships through trust,
-                        transparency and customer satisfaction.</p>
-                </div>
-
-                <!-- Commitment -->
-                <div class="mvs__card mvs__card--commit">
-                    <div class="mvs__card-icon" aria-hidden="true">🤝</div>
-                    <h3>Our Commitment</h3>
-                    <ul class="mvs__pillars">
-                        <li><span>🏦</span> Loans to fulfill your dreams.</li>
-                        <li><span>🛡️</span> Insurance to protect your future.</li>
-                        <li><span>📈</span> Investments to grow your wealth.</li>
-                    </ul>
-                    <p class="mvs__tagline">One Vision. Three Pillars. A Better Financial Future.</p>
-                </div>
-
-            </div>
-
-            <div class="mvs__cta">
-                <a href="about.html" class="btn btn--outline">
-                    Learn More About Us
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
                         stroke-linejoin="round" aria-hidden="true">
                         <path d="M5 12h14" />
@@ -434,22 +588,18 @@
             <!-- Animated 4-column stats strip (like reference) -->
             <div class="why__stats">
                 <div class="why-stat">
-                    <span class="why-stat__icon" aria-hidden="true">🤝</span>
                     <strong class="why-stat__num" data-target="50" data-suffix="+">0+</strong>
                     <span class="why-stat__label">Banking &amp; Financial Partnerships</span>
                 </div>
                 <div class="why-stat">
-                    <span class="why-stat__icon" aria-hidden="true">🎉</span>
                     <strong class="why-stat__num" data-prefix="₹" data-target="0" data-start="99">₹0</strong>
                     <span class="why-stat__label">Service Charge on Loan Consultancy</span>
                 </div>
                 <div class="why-stat">
-                    <span class="why-stat__icon" aria-hidden="true">❤️</span>
                     <strong class="why-stat__num" data-target="100" data-suffix="%">0%</strong>
                     <span class="why-stat__label">Transparent &amp; Customer-First</span>
                 </div>
                 <div class="why-stat">
-                    <span class="why-stat__icon" aria-hidden="true">🏛️</span>
                     <strong class="why-stat__num" data-target="3" data-suffix="-in-1">0-in-1</strong>
                     <span class="why-stat__label">Loans, Insurance &amp; Investments</span>
                 </div>
@@ -457,16 +607,15 @@
 
             <!-- Brief highlight pills -->
             <ul class="why__pills" aria-label="Key advantages">
-                <li><span>🎯</span> Personalized Guidance</li>
-                <li><span>💰</span> Competitive Interest Rates</li>
-                <li><span>⚡</span> Hassle-Free Processing</li>
-                <li><span>🛡️</span> Comprehensive Insurance</li>
-                <li><span>📈</span> Smart Investments</li>
-                <li><span>👨‍💼</span> Dedicated Expert Support</li>
+                <li>Personalized Guidance</li>
+                <li>Competitive Interest Rates</li>
+                <li>Hassle-Free Processing</li>
+                <li>Comprehensive Insurance</li>
+                <li>Smart Investments</li>
+                <li>Dedicated Expert Support</li>
             </ul>
 
             <div class="why__cta">
-                <p class="why__tagline">Your Dreams. Our Guidance. Your Financial Future.</p>
                 <div class="why__actions">
                     <a href="contact.html" class="btn">
                         Connect With Us
@@ -491,28 +640,84 @@
     </section>
 
     <!-- ===== GET IN TOUCH BANNER ===== -->
-    <section class="touch-banner" id="get-in-touch">
-        <div class="container touch-banner__inner">
-            <div class="touch-banner__text">
-                <h2>Feel free to get in touch with us</h2>
-                <p>One Trusted Partner. Complete Financial Solutions.<br>Let's Build a Better Financial Future Together!
-                    at Paisa Assist</p>
+    <section class="home-cta" id="get-in-touch">
+        <div class="container">
+            <div class="why-closing">
+                <h3>Your Dreams. Our Guidance. Your Financial Future.</h3>
+                <p>From fulfilling your financial needs to protecting your loved ones and growing your wealth, we're
+                    committed to being your trusted financial partner at every stage of life.</p>
+                <p class="why-closing__pillars">Loans &nbsp;|&nbsp; Insurance &nbsp;|&nbsp; Investments</p>
+                <p>Connect with us today and experience a smarter, simpler and more convenient way to manage your
+                    financial future!</p>
+                <div class="why-closing__actions">
+                    <a href="contact.html" class="why-closing__btn">
+                        Connect With Us
+                        <span class="touch-banner__circle" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7 17 17 7" />
+                                <path d="M8 7h9v9" />
+                            </svg>
+                        </span>
+                    </a>
+                </div>
             </div>
-            <a href="contact.html" class="touch-banner__btn">
-                Get in Touch
-                <span class="touch-banner__circle" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M7 17 17 7" />
-                        <path d="M8 7h9v9" />
-                    </svg>
-                </span>
-            </a>
         </div>
     </section>
 
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+        <div class="container site-footer__grid">
+            <div class="site-footer__brand">
+                <img src="images/logo-white.webp" alt="PAISA assist" class="site-footer__logo" />
+                <p class="site-footer__tagline">One Trusted Partner. Complete Financial Solutions.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="site-footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul class="site-footer__links">
+                    <li><a href="services.html#loans">Loan Services</a></li>
+                    <li><a href="services.html#insurance">Insurance Services</a></li>
+                    <li><a href="services.html#investments">Investment Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Office</h4>
+                <address class="site-footer__address">
+                    Level 4, Santhi Emerald Building, Cheruparambath Road, Kadavanthra, Opp Samsung Service Center,
+                    Ernakulam 682020
+                </address>
+                <a href="tel:+919090990939" class="site-footer__phone">90909 90939</a>
+            </div>
+        </div>
+        <div class="site-footer__bottom">
+            <p>© 2026 PAISA assist. All rights reserved.</p>
+        </div>
+    </footer>
+
     <script src="js/main.js"></script>
     <script>
+        /* ---- Mobile hamburger & dropdown ---- */
+        const hamburger = document.querySelector('.hamburger');
+        const navList = document.querySelector('.site-nav__list');
+        hamburger?.addEventListener('click', () => {
+            const open = navList.classList.toggle('mobile-open');
+            hamburger.setAttribute('aria-expanded', open);
+        });
+        document.querySelector('.home-mobile-header .chevron')?.addEventListener('click', e => {
+            e.preventDefault();
+            e.stopPropagation();
+            e.currentTarget.closest('.has-dropdown')?.classList.toggle('open');
+        });
+
         /* ---- Emoji carousel pill tabs ---- */
         const pills = document.querySelectorAll('.emo-pill');
         pills.forEach(pill => {
@@ -522,12 +727,22 @@
             });
         });
 
-        const track = document.querySelector('.emo-carousel__track-wrap');
-        document.querySelector('.emo-carousel__prev')?.addEventListener('click', () => {
-            track.scrollBy({ left: -200, behavior: 'smooth' });
-        });
-        document.querySelector('.emo-carousel__next')?.addEventListener('click', () => {
-            track.scrollBy({ left: 200, behavior: 'smooth' });
+        /* ---- Explore category tabs ---- */
+        const exploreTabs = document.querySelectorAll('.explore-tabs .emo-pill');
+        const exploreCards = document.querySelectorAll('.xp-cards .xp-card');
+
+        exploreTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const filter = tab.dataset.filter;
+                exploreTabs.forEach(t => {
+                    const isActive = t === tab;
+                    t.classList.toggle('emo-pill--active', isActive);
+                    t.setAttribute('aria-selected', String(isActive));
+                });
+                exploreCards.forEach(card => {
+                    card.hidden = card.dataset.category !== filter;
+                });
+            });
         });
 
         /* ---- Why Choose Us count-up animation ---- */

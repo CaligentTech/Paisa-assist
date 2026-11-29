@@ -12,6 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet" />
+    <link rel="icon" type="image/webp" href="images/PAISA Assist Logo on Transparent Background.webp" />
     <link rel="stylesheet" href="css/style.css" />
 </head>
 
@@ -21,7 +22,7 @@
     <header class="site-header">
         <nav class="site-nav" aria-label="Main navigation">
             <a href="index.html" class="site-nav__logo" aria-label="PAISA assist home">
-                <img src="images/logo-white.png" alt="PAISA assist" />
+                <img src="images/logo.webp" alt="PAISA assist" />
             </a>
 
             <ul class="site-nav__list">
@@ -30,22 +31,27 @@
 
                 <!-- Services with dropdown -->
                 <li class="has-dropdown">
-                    <button class="site-nav__dropbtn" aria-expanded="false" aria-haspopup="true">
+                    <a href="services.html" class="site-nav__dropbtn">
                         Services
                         <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
                             stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                             <path d="M6 9l6 6 6-6" />
                         </svg>
-                    </button>
+                    </a>
                     <ul class="dropdown" role="menu">
                         <li role="none">
                             <a href="services.html#loans" role="menuitem" class="dropdown__item">
                                 <span class="dropdown__icon">
                                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
                                         stroke-linecap="round" stroke-linejoin="round">
-                                        <path d="M12 3 3 8l9 5 9-5-9-5Z" />
-                                        <path d="m3 12 9 5 9-5" />
-                                        <path d="m3 16 9 5 9-5" />
+                                        <path d="M3 21h18" />
+                                        <path d="M3 10h18" />
+                                        <path d="M5 6l7-3 7 3" />
+                                        <path d="M4 10v11" />
+                                        <path d="M20 10v11" />
+                                        <path d="M8 14v3" />
+                                        <path d="M12 14v3" />
+                                        <path d="M16 14v3" />
                                     </svg>
                                 </span>
                                 Loan Services
@@ -64,10 +70,10 @@
                         <li role="none">
                             <a href="services.html#investments" role="menuitem" class="dropdown__item">
                                 <span class="dropdown__icon">
-                                    <svg viewBox="0 0 24 24" fill="currentColor">
-                                        <rect x="4" y="13" width="4" height="7" rx="1" />
-                                        <rect x="10" y="9" width="4" height="11" rx="1" />
-                                        <rect x="16" y="4" width="4" height="16" rx="1" />
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 7 13.5 15.5 8.5 10.5 2 17" />
+                                        <polyline points="16 7 22 7 22 13" />
                                     </svg>
                                 </span>
                                 Investment Services
@@ -91,8 +97,8 @@
         <div class="page-hero__inner">
             <p class="page-hero__label">Disbursing Happiness</p>
             <h1 class="page-hero__title">Your Financial Dreams, Our Commitment!</h1>
-            <p class="page-hero__sub">One Trusted Partner. Complete Financial Solutions. Let's Build a Better Financial
-                Future Together!</p>
+            <p class="page-hero__sub">Looking for the right financial solutions to secure your future and achieve your
+                dreams? We're here to make it happen!</p>
         </div>
     </section>
 
@@ -102,25 +108,18 @@
             <div class="container about-story__grid">
 
                 <div class="about-story__main">
-                    <span class="eyebrow">Who We Are</span>
-                    <h2 class="section-title">More Than Consultants — <span>Your Financial Partners for Life.</span>
-                    </h2>
+                    <h2 class="section-title">Who <span>we are</span></h2>
                     <p class="about-story__lead">
-                        At <strong>PAISA assist</strong>, we believe financial clarity shouldn't be complicated. Guided
-                        by our core ethos — <em>Disbursing Happiness</em> — we bridge the gap between your aspirations
-                        and the right financial solutions.
+                        As a trusted financial consultancy partnered with 50+ leading banks and financial institutions,
+                        we offer a comprehensive range of financial solutions tailored to your needs and goals.
                     </p>
                     <p>
-                        Based in Kadavanthra, Ernakulam and partnered with <strong>50+ leading banks, NBFCs, and
-                            financial institutions</strong>, we act as a single-window advisory for individuals,
-                        families, and growing businesses. Instead of navigating confusing bank terms alone, you get
-                        unbiased comparisons and hands-on support from application to disbursal.
+                        Whether you're looking for a Personal Loan, Business Loan, Home Loan, Car Loan, or other
+                        financing options, our expert team is here to guide you every step of the way.
                     </p>
                     <p>
-                        Whether you are buying your first home, scaling a business, safeguarding your loved ones with
-                        the right insurance cover, or building long-term wealth through disciplined investments, our
-                        dedicated team stands beside you at every milestone — with <strong>zero service charge on loan
-                            consultancy</strong>.
+                        Beyond loans, we also help you explore the right Insurance and Investment Solutions to protect
+                        what matters most, grow your wealth and build a financially secure future.
                     </p>
 
                     <div class="about-story__actions">
@@ -136,35 +135,6 @@
                     </div>
                 </div>
 
-                <aside class="about-story__aside" aria-label="PAISA assist key highlights">
-                    <div class="story-card">
-                        <span class="story-card__icon" aria-hidden="true">🏦</span>
-                        <div>
-                            <strong>50+ Banking &amp; NBFC Partners</strong>
-                            <p>Wide institutional network so you can compare offers and secure the best terms
-                                effortlessly.</p>
-                        </div>
-                    </div>
-                    <div class="story-card">
-                        <span class="story-card__icon" aria-hidden="true">🎉</span>
-                        <div>
-                            <strong>Zero Loan Consultancy Fee</strong>
-                            <p>100% transparent guidance with no hidden charges or consultancy fees on loans.</p>
-                        </div>
-                    </div>
-                    <div class="story-card">
-                        <span class="story-card__icon" aria-hidden="true">🧩</span>
-                        <div>
-                            <strong>3-in-1 Financial Ecosystem</strong>
-                            <p>Loans, Insurance, and Investments seamlessly coordinated under one trusted roof.</p>
-                        </div>
-                    </div>
-                    <div class="story-office">
-                        <span>📍 Kadavanthra, Ernakulam</span>
-                        <a href="tel:9090990939">📞 90909 90939</a>
-                    </div>
-                </aside>
-
             </div>
         </section>
 
@@ -172,77 +142,32 @@
         <section class="about-services" id="our-services">
             <div class="container">
                 <div class="about-section__header">
-                    <span class="eyebrow">What We Offer</span>
                     <h2 class="section-title">Our Comprehensive <span>Financial Services</span></h2>
-                    <p>Everything you need to borrow smart, protect what matters most, and grow your wealth — all under
-                        one trusted roof.</p>
                 </div>
 
                 <div class="about-pillars">
-                    <!-- Loans -->
                     <article class="about-pillar">
-                        <div class="about-pillar__head">
-                            <span class="about-pillar__icon" aria-hidden="true">🏦</span>
-                            <div>
-                                <span class="about-pillar__tag">01 · Financing</span>
-                                <h3>Loan Services</h3>
-                            </div>
-                        </div>
-                        <p>Personal Loans, Business Loans, Home Loans, Car Loans, Loan Against Property and more — with
-                            <strong>zero service charge on loan consultancy</strong>.
-                        </p>
-                        <ul class="about-pillar__list">
-                            <li>New Car Loan</li>
-                            <li>Used Car Loan</li>
-                            <li>Car Loan Top-Up</li>
-                            <li>Personal Loan</li>
-                            <li>Business Loan</li>
-                            <li>Property Loan (LAP)</li>
-                            <li>Home Loan</li>
-                            <li>Credit Card</li>
-                        </ul>
-                        <a href="services.html#loans" class="service-card__btn">Explore Loan Services →</a>
+                        <h3>Loan Services</h3>
+                        <p>Personal Loans, Business Loans, Home Loans, Car Loans, Loan Against Property and more.</p>
                     </article>
 
-                    <!-- Insurance -->
                     <article class="about-pillar">
-                        <div class="about-pillar__head">
-                            <span class="about-pillar__icon" aria-hidden="true">🛡️</span>
-                            <div>
-                                <span class="about-pillar__tag">02 · Protection</span>
-                                <h3>Insurance Services</h3>
-                            </div>
-                        </div>
-                        <p>Beyond loans, we help you explore the right Insurance to protect yourself, your family, and
-                            your valuable assets.</p>
-                        <ul class="about-pillar__list">
-                            <li>Life Insurance</li>
-                            <li>Health Insurance</li>
-                            <li>Motor Insurance</li>
-                            <li>Other Protection Solutions</li>
-                        </ul>
-                        <a href="services.html#insurance" class="service-card__btn">Explore Insurance Services →</a>
+                        <h3>Insurance Services</h3>
+                        <p>Life Insurance, Health Insurance, Motor Insurance and other protection solutions.</p>
                     </article>
 
-                    <!-- Investments -->
                     <article class="about-pillar">
-                        <div class="about-pillar__head">
-                            <span class="about-pillar__icon" aria-hidden="true">📈</span>
-                            <div>
-                                <span class="about-pillar__tag">03 · Wealth</span>
-                                <h3>Investment Services</h3>
-                            </div>
-                        </div>
-                        <p>Investment Solutions to grow your wealth, achieve your financial goals, and build a
-                            financially secure future.</p>
-                        <ul class="about-pillar__list">
-                            <li>SIP (Systematic Investment Plans)</li>
-                            <li>Mutual Funds</li>
-                            <li>Wealth Management</li>
-                            <li>Savings Plans &amp; Investment Solutions</li>
-                        </ul>
-                        <a href="services.html#investments" class="service-card__btn">Explore Investment Services →</a>
+                        <h3>Investment Services</h3>
+                        <p>Mutual Funds, Wealth Management, Savings Plans and investment solutions to help you achieve
+                            your financial goals.</p>
                     </article>
+                </div>
+
+                <div class="about-services__closing">
+                    <p class="about-services__lead">One Trusted Partner. Complete Financial Solutions.</p>
+                    <p>From fulfilling your immediate financial needs to protecting your family and planning for tomorrow,
+                        we're committed to supporting you at every stage of your financial journey.</p>
+                    <p class="about-services__cta">Let's Build a Better Financial Future Together!</p>
                 </div>
             </div>
         </section>
@@ -252,18 +177,13 @@
             <div class="container">
 
                 <div class="about-section__header">
-                    <span class="eyebrow">Purpose &amp; Direction</span>
                     <h2 class="section-title">Building Financial Confidence. <span>Securing Your Future.</span></h2>
-                    <p>Every recommendation we make is anchored in clarity, ethics, and your long-term financial
-                        well-being.</p>
                 </div>
 
                 <div class="about-mv__split">
                     <!-- Mission (light card) -->
                     <article class="mv-panel mv-panel--light">
-                        <span class="mv-panel__num" aria-hidden="true">01</span>
                         <div class="mv-panel__head">
-                            <span class="mv-panel__badge" aria-hidden="true">🎯</span>
                             <h3>Our Mission</h3>
                         </div>
                         <p>To simplify financial decision-making by providing reliable loan assistance, personalized
@@ -271,18 +191,11 @@
                             services more accessible through professional expertise, transparent practices and dedicated
                             customer support, helping individuals and businesses achieve their financial goals with
                             confidence.</p>
-                        <ul class="mv-panel__points">
-                            <li>Accessible, jargon-free financial guidance</li>
-                            <li>Transparent practices with zero hidden surprises</li>
-                            <li>End-to-end support for individuals &amp; businesses</li>
-                        </ul>
                     </article>
 
                     <!-- Vision (royal blue contrast card) -->
                     <article class="mv-panel mv-panel--royal">
-                        <span class="mv-panel__num" aria-hidden="true">02</span>
                         <div class="mv-panel__head">
-                            <span class="mv-panel__badge" aria-hidden="true">🔭</span>
                             <h3>Our Vision</h3>
                         </div>
                         <p>To become a trusted and preferred partner in comprehensive financial services by offering
@@ -290,11 +203,6 @@
                             lasting relationships through trust, transparency and customer satisfaction while empowering
                             individuals and businesses to secure their financial future, protect what matters most and
                             create long-term wealth.</p>
-                        <ul class="mv-panel__points">
-                            <li>Comprehensive solutions under one roof</li>
-                            <li>Lasting relationships built on trust</li>
-                            <li>Empowering long-term wealth &amp; protection</li>
-                        </ul>
                     </article>
                 </div>
 
@@ -305,9 +213,9 @@
                         <h3>One Vision. Three Pillars.<br>A Better Financial Future.</h3>
                     </div>
                     <div class="mv-commitment__pillars">
-                        <div class="mv-pillar"><span>🏦</span> Loans to fulfill your dreams.</div>
-                        <div class="mv-pillar"><span>🛡️</span> Insurance to protect your future.</div>
-                        <div class="mv-pillar"><span>📈</span> Investments to grow your wealth.</div>
+                        <div class="mv-pillar">Loans to fulfill your dreams.</div>
+                        <div class="mv-pillar">Insurance to protect your future.</div>
+                        <div class="mv-pillar">Investments to grow your wealth.</div>
                     </div>
                 </div>
 
@@ -331,63 +239,54 @@
 
                 <div class="why-grid">
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">🤝</span>
                         <h3>50+ Banking Partnerships</h3>
                         <p>Access a wide network of 50+ banks and financial institutions to explore multiple loan
                             options and financial opportunities.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">🎯</span>
                         <h3>Personalized Financial Guidance</h3>
                         <p>We understand your financial needs and goals, helping you explore suitable loan, insurance
                             and investment solutions.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">💰</span>
                         <h3>Competitive Interest Rates</h3>
                         <p>Compare available loan offers, interest rates and repayment terms to make informed borrowing
                             decisions.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">⚡</span>
                         <h3>Hassle-Free Processing</h3>
                         <p>Get professional assistance with documentation, applications and procedures for a smoother
                             financial experience.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">🛡️</span>
                         <h3>Comprehensive Insurance Solutions</h3>
                         <p>Explore suitable Life, Health, Motor and other insurance solutions to protect yourself, your
                             family and your valuable assets.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">📈</span>
                         <h3>Smart Investment Opportunities</h3>
                         <p>Discover investment options such as Mutual Funds and other suitable financial products to
                             help grow your wealth and work towards your long-term financial goals.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">👨‍💼</span>
                         <h3>Dedicated Expert Assistance</h3>
                         <p>Our team provides personalized guidance and continuous support throughout your loan,
                             insurance and investment journey.</p>
                     </article>
 
                     <article class="why-card">
-                        <span class="why-card__icon" aria-hidden="true">❤️</span>
                         <h3>Customer-First Approach</h3>
                         <p>Your financial security, goals and satisfaction are always our top priorities. We believe in
                             building lasting relationships through trust, transparency and dependable service.</p>
                     </article>
 
-                    <article class="why-card why-card--highlight">
-                        <span class="why-card__icon" aria-hidden="true">🎉</span>
+                    <article class="why-card">
                         <h3>ZERO SERVICE CHARGE ON LOAN CONSULTANCY</h3>
                         <p>Enjoy our loan consultancy assistance with ZERO SERVICE CHARGE. No consultancy service fee –
                             just dedicated guidance and support to help you find the right loan solution.</p>
@@ -395,45 +294,63 @@
                 </div>
 
                 <div class="why-closing">
-                    <h3>Your Dreams. Our Guidance. Your Financial Future.</h3>
-                    <p>From fulfilling your financial needs to protecting your loved ones and growing your wealth, we're
-                        committed to being your trusted financial partner at every stage of life.</p>
-                    <p class="why-closing__pillars">Loans &nbsp;|&nbsp; Insurance &nbsp;|&nbsp; Investments</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ===== GET IN TOUCH BANNER ===== -->
-        <section class="touch-banner" id="get-in-touch">
-            <div class="container touch-banner__inner">
-                <div class="touch-banner__text">
-                    <h2>Feel free to get in touch with us</h2>
-                    <p>One Trusted Partner. Complete Financial Solutions. Let's Build a Better Financial Future
-                        Together!<br>
-                        <strong>Office:</strong> Level 4, Santhi Emerald Building, Cheruparambath Road, Kadavanthra, Opp
-                        Samsung Service Center, Ernakulam 682020 &nbsp;|&nbsp; <strong>Call:</strong> <a
-                            href="tel:9090990939" style="color: var(--royal); font-weight: 700;">90909 90939</a>
+                    <h3>Ready to Take Your Financial Future Forward?</h3>
+                    <p>One Trusted Partner. Complete Financial Solutions. Let's build a better financial future together.
                     </p>
+                    <div class="why-closing__actions">
+                        <a href="contact.html" class="why-closing__btn">
+                            Get in Touch
+                            <span class="touch-banner__circle" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M7 17 17 7" />
+                                    <path d="M8 7h9v9" />
+                                </svg>
+                            </span>
+                        </a>
+                    </div>
                 </div>
-                <a href="contact.html" class="touch-banner__btn">
-                    Connect With Us
-                    <span class="touch-banner__circle" aria-hidden="true">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
-                            stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M7 17 17 7" />
-                            <path d="M8 7h9v9" />
-                        </svg>
-                    </span>
-                </a>
+
             </div>
         </section>
     </main>
 
     <!-- ===== FOOTER ===== -->
     <footer class="site-footer">
-        <p>© 2025 PAISA assist — Disbursing Happiness. All rights reserved. &nbsp;|&nbsp; <a href="tel:9090990939">90909
-                90939</a> &nbsp;|&nbsp; <a href="contact.html">Contact Us</a></p>
+        <div class="container site-footer__grid">
+            <div class="site-footer__brand">
+                <img src="images/logo-white.webp" alt="PAISA assist" class="site-footer__logo" />
+                <p class="site-footer__tagline">One Trusted Partner. Complete Financial Solutions.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="site-footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Services</h4>
+                <ul class="site-footer__links">
+                    <li><a href="services.html#loans">Loan Services</a></li>
+                    <li><a href="services.html#insurance">Insurance Services</a></li>
+                    <li><a href="services.html#investments">Investment Services</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Office</h4>
+                <address class="site-footer__address">
+                    Level 4, Santhi Emerald Building, Cheruparambath Road, Kadavanthra, Opp Samsung Service Center,
+                    Ernakulam 682020
+                </address>
+                <a href="tel:+919090990939" class="site-footer__phone">90909 90939</a>
+            </div>
+        </div>
+        <div class="site-footer__bottom">
+            <p>© 2026 PAISA assist. All rights reserved.</p>
+        </div>
     </footer>
 
     <script src="script/main.js"></script>
@@ -442,7 +359,9 @@
         const dropBtn = document.querySelector('.site-nav__dropbtn');
         const dropParent = dropBtn?.closest('.has-dropdown');
 
-        dropBtn?.addEventListener('click', () => {
+        dropBtn?.querySelector('.chevron')?.addEventListener('click', e => {
+            e.preventDefault();
+            e.stopPropagation();
             const open = dropParent.classList.toggle('open');
             dropBtn.setAttribute('aria-expanded', open);
         });
