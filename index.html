@@ -192,9 +192,33 @@
                     </span>
                 </a>
 
-                <!-- Glossy Golden Rupee Coin -->
+                <!-- Glossy Golden Rupee Coin -> 3D coin.png spin -> Flag-waving Cash Note -->
                 <div class="hero-visual" id="hero-animation">
-                    <img src="images/Glossy Golden Rupee Coin.webp" alt="PAISA assist Rupee Coin" class="hero-coin" />
+                    <img src="images/Glossy Golden Rupee Coin.webp" alt="PAISA assist Rupee Coin" class="hero-coin-intro" />
+                    <div class="hero-coin-stage" aria-hidden="true">
+                        <div class="hero-coin-3d">
+                            <div class="coin-face coin-face--front">
+                                <img src="images/coin.png" alt="" />
+                                <span class="coin-sheen"></span>
+                            </div>
+                            <span class="coin-edge coin-edge--1"></span>
+                            <span class="coin-edge coin-edge--2"></span>
+                            <span class="coin-edge coin-edge--3"></span>
+                            <span class="coin-edge coin-edge--4"></span>
+                            <span class="coin-edge coin-edge--5"></span>
+                            <span class="coin-edge coin-edge--6"></span>
+                            <span class="coin-edge coin-edge--7"></span>
+                            <span class="coin-edge coin-edge--8"></span>
+                            <span class="coin-edge coin-edge--9"></span>
+                            <div class="coin-face coin-face--back">
+                                <img src="images/coin.png" alt="" />
+                                <span class="coin-sheen"></span>
+                            </div>
+                        </div>
+                        <div class="coin-shadow"></div>
+                    </div>
+                    <img src="images/cash.png" alt="PAISA assist Cash Note" class="hero-cash hero-cash--fallback" />
+                    <canvas class="hero-cash hero-cash--wave" aria-hidden="true"></canvas>
                 </div>
 
                 <a href="services.html#insurance" class="card card--small">
@@ -785,6 +809,110 @@
         } else if (whySection) {
             animateWhyStats();
         }
+
+        /* ---- Flag-waving cash note canvas for hero coin -> cash animation ---- */
+        (function initHeroCashWave() {
+            const container = document.getElementById('hero-animation');
+            const canvas = container?.querySelector('.hero-cash--wave');
+            const fallbackImg = container?.querySelector('.hero-cash--fallback');
+            if (!container || !canvas || !fallbackImg) return;
+            if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+            const ctx = canvas.getContext('2d');
+            if (!ctx) return;
+
+            const img = new Image();
+            img.src = fallbackImg.getAttribute('src');
+
+            let heroVisible = true;
+            const heroEl = document.querySelector('.hero');
+            if (heroEl && 'IntersectionObserver' in window) {
+                new IntersectionObserver(entries => {
+                    heroVisible = entries[0].isIntersecting;
+                }, { threshold: 0.02 }).observe(heroEl);
+            }
+
+            function startWave() {
+                if (!img.naturalWidth || !img.naturalHeight) return;
+
+                const dpr = Math.min(window.devicePixelRatio || 1, 2);
+                const logicalW = 560;
+                const drawH = logicalW * (img.naturalHeight / img.naturalWidth);
+                const padY = drawH * 0.09;
+                const logicalH = drawH + padY * 2;
+
+                canvas.width = Math.round(logicalW * dpr);
+                canvas.height = Math.round(logicalH * dpr);
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                container.classList.add('has-cash-wave');
+
+                const slices = 140;
+                const sliceW = logicalW / slices;
+                const srcSliceW = img.naturalWidth / slices;
+
+                function render(now) {
+                    if (!document.hidden && heroVisible) {
+                        const t = now * 0.001;
+                        ctx.clearRect(0, 0, logicalW, logicalH);
+
+                        ctx.globalCompositeOperation = 'source-over';
+                        for (let i = 0; i < slices; i++) {
+                            const u = i / slices;
+                            const sx = i * srcSliceW;
+                            const sw = Math.min(srcSliceW + 0.5, img.naturalWidth - sx);
+                            const x = i * sliceW;
+                            const wave =
+                                Math.sin(u * Math.PI * 2.5 - t * 4.4) * 0.82 +
+                                Math.sin(u * Math.PI * 4.2 - t * 6.4) * 0.18;
+                            const amp = drawH * 0.055 * (0.35 + 0.65 * u);
+                            const y = padY + wave * amp;
+
+                            const slope = Math.cos(u * Math.PI * 2.5 - t * 4.4);
+                            const scaleY = 1 - Math.abs(slope) * 0.025;
+                            const h = drawH * scaleY;
+                            const yOffset = y + (drawH - h) * 0.5;
+
+                            ctx.drawImage(
+                                img,
+                                sx,
+                                0,
+                                sw,
+                                img.naturalHeight,
+                                x,
+                                yOffset,
+                                sliceW + 0.75,
+                                h
+                            );
+                        }
+
+                        ctx.globalCompositeOperation = 'source-atop';
+                        for (let i = 0; i < slices; i++) {
+                            const u = i / slices;
+                            const x0 = Math.round(i * sliceW);
+                            const x1 = Math.round((i + 1) * sliceW);
+                            const slope = Math.cos(u * Math.PI * 2.5 - t * 4.4);
+                            if (slope > 0.02) {
+                                ctx.fillStyle = `rgba(255, 255, 255, ${(slope * 0.14).toFixed(3)})`;
+                                ctx.fillRect(x0, 0, x1 - x0, logicalH);
+                            } else if (slope < -0.02) {
+                                ctx.fillStyle = `rgba(8, 22, 60, ${(-slope * 0.11).toFixed(3)})`;
+                                ctx.fillRect(x0, 0, x1 - x0, logicalH);
+                            }
+                        }
+                    }
+                    requestAnimationFrame(render);
+                }
+
+                requestAnimationFrame(render);
+            }
+
+            if (img.complete && img.naturalWidth) {
+                startWave();
+            } else {
+                img.addEventListener('load', startWave, { once: true });
+            }
+        })();
     </script>
 </body>
 
