@@ -63,8 +63,7 @@ ul {
     padding: 120px 32px;
     color: var(--white);
     overflow: hidden;
-    background-color: var(--royal);
-    /* fallback while the image loads */
+    background: #001F59;
 }
 
 /* Hero background image: replace images/hero-bg.jpg to change it */
@@ -3851,4 +3850,70 @@ ul {
 
 .svc-modal__body .form {
     margin-top: 24px;
+}
+
+/* ---- Preloader ---- */
+.preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    transition: opacity 0.45s ease, visibility 0.45s ease;
+}
+
+.preloader--done {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.preloader__spinner {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(11, 20, 55, 0.16);
+    border-bottom-color: var(--ink);
+    animation: preloader-spin 0.9s linear infinite;
+}
+
+.preloader__text {
+    font-size: clamp(1.2rem, 3.6vw, 2.35rem);
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-align: center;
+    padding: 0 20px;
+    background: linear-gradient(90deg, rgba(11, 20, 55, 0.24) 0%, var(--ink) 45%, var(--ink) 65%, rgba(11, 20, 55, 0.24) 100%);
+    background-size: 200% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: preloader-sweep 1.6s linear infinite;
+}
+
+.preloader__sub {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.36em;
+    color: var(--muted);
+    margin-top: -10px;
+}
+
+@keyframes preloader-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes preloader-sweep {
+    0% {
+        background-position: 100% 0;
+    }
+    100% {
+        background-position: -100% 0;
+    }
 }

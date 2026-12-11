@@ -18,6 +18,13 @@
 
 <body>
 
+    <!-- PRELOADER -->
+    <div class="preloader" id="preloader" aria-hidden="true">
+        <div class="preloader__spinner"></div>
+        <p class="preloader__text">Disbursing happiness</p>
+        <p class="preloader__sub">Since 2011</p>
+    </div>
+
     <!-- MOBILE HEADER (homepage only, shown <= 900px) -->
     <header class="site-header home-mobile-header">
         <nav class="site-nav" aria-label="Mobile navigation">
@@ -90,14 +97,8 @@
     <!-- HERO -->
     <header class="hero" id="home">
 
-        <!-- LEFT: blue panel (background is an image the client can swap) -->
+        <!-- LEFT: blue panel -->
         <div class="hero-left">
-            <picture>
-                <!-- Mobile view (900px and below) -->
-                <source media="(max-width: 900px)" srcset="images/hero-bg-mobile.webp" />
-                <!-- Desktop view (default) -->
-                <img class="hero-bg" src="images/hero-bg-desktop.webp" alt="" />
-            </picture>
 
             <nav class="nav" aria-label="Main navigation">
                 <ul>
@@ -732,6 +733,14 @@
 
     <script src="js/main.js"></script>
     <script>
+        /* ---- Preloader ---- */
+        window.addEventListener('load', () => {
+            const preloader = document.getElementById('preloader');
+            if (preloader) {
+                setTimeout(() => preloader.classList.add('preloader--done'), 700);
+            }
+        });
+
         /* ---- Mobile hamburger & dropdown ---- */
         const hamburger = document.querySelector('.hamburger');
         const navList = document.querySelector('.site-nav__list');
